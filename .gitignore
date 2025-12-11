@@ -1,0 +1,22 @@
+@'
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+.env
+.env.local
+.env.*.local
+
+# VS Code
+.vscode/
+
+# build / coverage
+dist/
+build/
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+'@ > .gitignore
